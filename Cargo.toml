@@ -3,6 +3,7 @@ authors = ["liuhuo23 <liuhuo2370@gmai.com>"]
 description = "一个简的易的 Tauri 插件，用于在 Tauri 应用中使用 Polodb 数据库。"
 edition = "2021"
 exclude = ["/examples", "/dist-js", "/guest-js", "/node_modules"]
+license = "LicenseRef-MITNC-1.0"
 links = "tauri-plugin-polodb"
 name = "tauri-plugin-polodb"
 rust-version = "1.77.2"
