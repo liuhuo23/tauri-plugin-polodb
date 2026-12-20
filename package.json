@@ -3,6 +3,7 @@
   "version": "0.0.2",
   "author": "liuhuo23",
   "description": "",
+  "license": "LicenseRef-MITNC-1.0",
   "type": "module",
   "types": "./dist-js/index.d.ts",
   "main": "./dist-js/index.cjs",
